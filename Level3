@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>Pizza Order</title>
+
+    <style>
+
+        body{
+            text-align:center;
+            font-family:Arial;
+            background-color:lightyellow;
+        }
+
+        .box{
+            background-color:white;
+            width:300px;
+            margin:auto;
+            padding:20px;
+            margin-top:50px;
+        }
+
+        select{
+            width:200px;
+            padding:10px;
+            margin:10px;
+        }
+
+        button{
+            padding:10px 20px;
+            background-color:green;
+            color:white;
+            border:none;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="box">
+
+        <h1>Pizza Order</h1>
+
+        <select id="pizza">
+
+            <option>Veg Pizza</option>
+
+            <option>Cheese Pizza</option>
+
+            <option>Paneer Pizza</option>
+
+        </select>
+
+        <br>
+
+        <select id="size">
+
+            <option>Small</option>
+
+            <option>Medium</option>
+
+            <option>Large</option>
+
+        </select>
+
+        <br>
+
+        <button onclick="orderPizza()">
+            Order
+        </button>
+
+        <h2 id="result"></h2>
+
+    </div>
+
+    <script>
+
+        function orderPizza(){
+
+            let pizza =
+            document.getElementById("pizza").value;
+
+            let size =
+            document.getElementById("size").value;
+
+            document.getElementById("result")
+            .innerHTML =
+            "You Ordered " + size + " " + pizza;
+
+        }
+
+    </script>
+
+</body>
+</html>
